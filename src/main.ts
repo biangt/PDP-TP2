@@ -8,7 +8,7 @@ import {
     detalleTarea, 
     verTareaFiltro, 
     buscarConIndexOf 
-} from './funciones';
+} from './funciones.js';
 
 
 type Tareas = Tarea[];
